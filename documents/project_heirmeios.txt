@@ -1,9 +1,0 @@
-PROJECT: HeirMeios Multi-Agent Application Tooling (Internship, Jan 2026 - May 2026)
-
-What I did
-- Orchestrated 5 specialized agents, reducing manual application prep time by ~1 hour per job.
-- Improved output relevance by 40% vs. prompt-only baseline measured via LLM-as-Judge eval harness and RAG.
-- Scored resume bullets across 3 axes (relevance, specificity, keyword alignment) on 200+ samples.
-- Reduced LLM token usage by 30% through prompt compression and meta prompting techniques.
-
-Keywords: multi-agent, RAG, LLM-as-Judge, evals, prompt compression, meta prompting

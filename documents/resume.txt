@@ -11,7 +11,7 @@ RAG pipelines, and AWS (Cloud Practitioner certified). Building agentic AI syste
 EXPERIENCE
 
 Software Engineer Intern | HeirMeios | Jan 2026 - May 2026
-- Orchestrated 5 specialized agents, reducing manual application prep time by ~1 hour per job.
+- Orchestrated 5 specialized agents in ApplyDev, reducing manual application prep time by ~1 hour per job.
 - Improved output relevance by 40% vs. prompt-only baseline measured via LLM-as-Judge eval harness and RAG.
 - Scored resume bullets across 3 axes (relevance, specificity, keyword alignment) on 200+ samples.
 - Reduced LLM token usage by 30% through prompt compression and meta prompting techniques.

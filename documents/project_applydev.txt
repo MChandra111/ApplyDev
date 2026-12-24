@@ -1,4 +1,4 @@
-PROJECT: ApplyDev — Multi-Agent Job Application Research System (Portfolio, 2025–2026)
+PROJECT: ApplyDev — Multi-Agent Job Application Research System (HeirMeios internship, Jan 2026 - May 2026)
 
 Stack: LangGraph, Groq, Claude, FastAPI, React, Pinecone, Tavily, Docker, AWS (planned)
 
@@ -10,8 +10,12 @@ What I did
   retrieve resume evidence (RAG), write bullets/cover letter, score opportunity fit.
 - Built RAG ingestion over resume + project docs with chunking and Pinecone vector search.
 - Exposed streaming progress via Server-Sent Events to a React pipeline UI.
+- Scored resume bullets across 3 axes (relevance, specificity, keyword alignment) on 200+ samples.
+- Reduced LLM token usage by 30% through prompt compression and meta prompting techniques.
 
 Outcome
 End-to-end demo from job URL to tailored materials with eval harness for bullet quality (LLM-as-judge).
+Orchestrated 5 specialized agents, reducing manual application prep time by ~1 hour per job.
+Improved output relevance by 40% vs. prompt-only baseline measured via LLM-as-Judge eval harness and RAG.
 
-Keywords: LangGraph, RAG, Pinecone, FastAPI, React, SSE, agents, evals
+Keywords: HeirMeios, LangGraph, RAG, Pinecone, FastAPI, React, SSE, agents, evals
