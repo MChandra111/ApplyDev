@@ -1,19 +1,9 @@
-PROJECT: Heirmeios Inventory Dashboard (Internship, 2024)
-
-Stack: React 18, TypeScript, Vite, FastAPI, PostgreSQL, Docker
-
-Problem
-Operations team relied on a slow admin dashboard when filtering 10k+ SKU records. Page loads exceeded 4 seconds
-and re-renders blocked the main thread during peak hours.
+PROJECT: HeirMeios Multi-Agent Application Tooling (Internship, Jan 2026 - May 2026)
 
 What I did
-- React performance optimization: React.memo on table rows, useMemo for derived filters, code-splitting with
-  React.lazy + Suspense for heavy chart modules.
-- Measured with Lighthouse and React Profiler; targeted the SKU table and chart bundle as primary bottlenecks.
-- Reduced initial load time by 38% (4.2s → 2.6s) after webpack bundle analysis and removing unused MUI imports.
-- Paired with backend teammate to add paginated FastAPI endpoints instead of client-side full dataset loads.
+- Orchestrated 5 specialized agents, reducing manual application prep time by ~1 hour per job.
+- Improved output relevance by 40% vs. prompt-only baseline measured via LLM-as-Judge eval harness and RAG.
+- Scored resume bullets across 3 axes (relevance, specificity, keyword alignment) on 200+ samples.
+- Reduced LLM token usage by 30% through prompt compression and meta prompting techniques.
 
-Outcome
-Dashboard felt responsive for daily ops users; team adopted the profiling checklist for future features.
-
-Keywords: React, performance, load time, memoization, code splitting, FastAPI, PostgreSQL
+Keywords: multi-agent, RAG, LLM-as-Judge, evals, prompt compression, meta prompting

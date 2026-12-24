@@ -1,4 +1,4 @@
-"""Phase 2 acceptance test: React performance query should surface Heirmeios."""
+"""Phase 2 acceptance test: React performance query should surface EdQuill."""
 
 import sys
 from pathlib import Path
@@ -11,7 +11,7 @@ from app.config import configure_logging, load_project_env
 from app.rag.retrieval import retrieve_experience
 
 TEST_QUERY = "React performance optimization"
-EXPECTED_MARKERS = ("heirmeios", "load time", "38%")
+EXPECTED_MARKERS = ("edquill", "load time", "60%")
 
 
 def main() -> None:
@@ -33,10 +33,10 @@ def main() -> None:
 
     combined = " ".join(item["text"].lower() for item in results)
     if any(marker in combined for marker in EXPECTED_MARKERS):
-        print("PASS — retrieval includes Heirmeios / load-time evidence.")
+        print("PASS — retrieval includes EdQuill / load-time evidence.")
         return
 
-    print("FAIL — expected Heirmeios performance content in top 3 chunks.")
+    print("FAIL — expected EdQuill performance content in top 3 chunks.")
     sys.exit(1)
 
 

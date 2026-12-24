@@ -70,7 +70,7 @@ It returns JSON scores 1–5 on three dimensions:
 | **Keyword match** | Are JD terms used naturally? |
 
 **Why not string match?**  
-“Cut load time 38%” and “reduced initial load by 38%” should both pass. A judge understands semantic equivalence; `grep` does not.
+“Cut load time 60%” and “reduced initial load by 60%” should both pass. A judge understands semantic equivalence; `grep` does not.
 
 **Why Groq here?**  
 The rest of the dev stack uses Groq (`llama-3.3-70b-versatile`). The project prompt mentions Claude for final demos — you can swap the judge client to Anthropic later for stricter grading; the harness interface stays the same.
