@@ -20,7 +20,7 @@ async def lifespan(_app: FastAPI):
 
 app = FastAPI(
     title="ApplyDev API",
-    description="Multi-agent job application research system",
+    description="Agentic workflow for job applications",
     version="0.2.0",
     lifespan=lifespan,
 )
