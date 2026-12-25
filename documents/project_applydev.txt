@@ -1,4 +1,4 @@
-PROJECT: ApplyDev — Multi-Agent Job Application Research System (HeirMeios internship, Jan 2026 - May 2026)
+PROJECT: ApplyDev — Agentic Workflow for Job Applications (HeirMeios internship, Jan 2026 - May 2026)
 
 Stack: LangGraph, Groq, Claude, FastAPI, React, Pinecone, Tavily, Docker, AWS (planned)
 
@@ -15,7 +15,7 @@ What I did
 
 Outcome
 End-to-end demo from job URL to tailored materials with eval harness for bullet quality (LLM-as-judge).
-Orchestrated 5 specialized agents, reducing manual application prep time by ~1 hour per job.
+Built an agentic workflow of specialized LLM steps in a fixed order, reducing manual application prep time by ~1 hour per job.
 Improved output relevance by 40% vs. prompt-only baseline measured via LLM-as-Judge eval harness and RAG.
 
-Keywords: HeirMeios, LangGraph, RAG, Pinecone, FastAPI, React, SSE, agents, evals
+Keywords: HeirMeios, LangGraph, RAG, Pinecone, FastAPI, React, SSE, agentic workflow, evals
