@@ -2,7 +2,7 @@
 
 > Tailored applications, grounded in evidence — not invented metrics.
 
-A multi-agent pipeline that researches a company, matches your real resume experience against a job posting, and drafts tailored resume bullets, a cover letter, and a fit score — for engineers tired of writing the same application from scratch every time.
+An agentic workflow that researches a company, matches your real resume experience against a job posting, and drafts tailored resume bullets, a cover letter, and a fit score — for engineers tired of writing the same application from scratch every time.
 
 Built during my Software Engineer internship at HeirMeios (Jan 2026 - May 2026).
 
@@ -10,9 +10,11 @@ Built during my Software Engineer internship at HeirMeios (Jan 2026 - May 2026).
 
 ## Why
 
-Most "resume tailoring" tools either rewrite your resume with invented metrics or make you manually re-explain your experience for every posting. ApplyDev instead treats your resume and project write-ups as a **retrieval corpus**: every bullet it writes has to be grounded in a chunk it actually pulled back from your documents, with an explicit rule against inventing numbers. Company research, requirement parsing, and writing are split into separate small agents rather than one mega-prompt, so each step is inspectable and independently testable.
+Most "resume tailoring" tools either rewrite your resume with invented metrics or make you manually re-explain your experience for every posting. ApplyDev instead treats your resume and project write-ups as a **retrieval corpus**: every bullet it writes has to be grounded in a chunk it actually pulled back from your documents, with an explicit rule against inventing numbers. Company research, requirement parsing, and writing are split into separate small steps rather than one mega-prompt, so each step is inspectable and independently testable.
 
 ## How it works
+
+The steps and their order are fixed in code: no model decides what runs next. The one open-ended step is company research, where the model chooses its own web searches, up to a set limit.
 
 1. **Scrape or accept a job description** — paste a URL and the scraper (`httpx` + BeautifulSoup) strips it to plain text, or paste JD text directly to skip scraping for sites that block bots.
 2. **Research and parse run in parallel** — a `ResearchAgent` runs an observe → act loop against Tavily search to find company size, recent news, tech stack mentions, and red flags; a `JDParserAgent` extracts required skills and years-of-experience requirements and matches each against your resume via Pinecone RAG.
